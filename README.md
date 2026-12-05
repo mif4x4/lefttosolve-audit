@@ -12,11 +12,13 @@
 **TL;DR.** The platform's Lean verification is **real**: continuous integration compiles proof
 submissions routed through `check-proof.yml` (and the batch path) against a pinned
 `formal-conjectures` checkout with a cached Mathlib, and rejects any proof whose axiom audit
-reports `sorryAx`. Its **attribution is synthetic**: the model names recorded for 32,519 outcomes
-do not correspond to any publicly existing model, and the human-review layer shows **89 of 100
-file commits under a single `claude` account** with no author field per verdict. Its **mathematical
-novelty is undemonstrated**. The verdict is a hybrid: a working verifier wrapped in synthetic
-provenance.
+reports `sorryAx`. Its **attribution is self-declared and not externally verifiable**: the model identifiers
+recorded for 32,519 outcomes match no publicly released model as of December 2026, and the
+human-review layer shows **89 of 100 file commits under a single automated account** with no
+author field per verdict. Its **mathematical novelty is undemonstrated**. The verdict is a
+hybrid: a working verifier whose provenance layer cannot be checked against any external record.
+Whether an unverifiable declaration amounts to fabrication is **not** decided here; the audit
+reports the observation and stops.
 
 ## How to read the numbers
 
@@ -77,7 +79,7 @@ Deviation codes (`DL0.*` … `DL4c.*`) are recorded in the pre-registrations and
 
 ### 1. Profile A — Platform & Review Provenance (`P_D`)
 
-#### 1.1. Recorded model names do not correspond to public models
+#### 1.1. Recorded model identifiers match no publicly released model
 
 | Recorded name | Outcomes |
 |---|---:|
@@ -347,12 +349,12 @@ audit and its files are **not** duplicated here.
 | Volume | 32,519 outcomes | 98,017 formalizations | 680,729 declarations |
 | Formal validity | CI compile step with `sorryAx` blocking, on submissions routed through `check-proof.yml` / `batch-check` | **99.998 %** compile (97,484 / 97,486) | reference standard |
 | Semantic validity | **undemonstrated** — F3 demoted to Level 0, OpenAlex blind at 0.02 %, kernel 3/3 on executable OEIS | **measured emptiness: 1 / 100** verified fact | — |
-| Attribution | **synthetic model names** | "OpenAI generation" | named humans |
+| Attribution | **self-declared, unverifiable** | "OpenAI generation" | named humans |
 | Connectivity | 0.010 imports / file | — | 3.833 imports / module |
 | Age | 9 days | — | 6 years |
 
 **The shared lesson, stated precisely.** In `math_openai`, formal validity coexists with *measured*
-semantic emptiness. In `lefttosolve`, formal verification coexists with *synthetic provenance and
+semantic emptiness. In `lefttosolve`, formal verification coexists with an *unverifiable provenance layer and
 undemonstrated novelty* — its semantic question was not answerable with the instruments available,
 which is a different and weaker claim than emptiness. In both cases, compilation certifies typing,
 not mathematical reality.

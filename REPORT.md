@@ -6,12 +6,13 @@ fixed before their respective measurements.
 
 ## 1. Verdict
 
-**Hybrid (H3).** A working Lean verifier wrapped in synthetic provenance.
+**Hybrid (H3).** A working Lean verifier wrapped in a provenance layer that cannot be
+checked against any external record.
 
 | Axis | Status | Basis |
 |---|---|---|
 | Lean compilation | **real** | `Compile and audit axioms` step present in every probed run; `sorryAx` rejected |
-| Attribution of execution | **synthetic** | recorded model names match no public model |
+| Attribution of execution | **self-declared, unverifiable** | recorded model identifiers match no publicly released model |
 | Attribution of review | **internal** | 89/100 file commits under one account; no author field per verdict |
 | Mathematical novelty | **undemonstrated** | bibliographic oracles blind on this corpus |
 

@@ -4,24 +4,24 @@ type: dataset
 title: "Formal Verification Meets Synthetic Attribution: Multi-Layer Audit of the lefttosolve / open-math-agents Platform"
 abstract: >-
   Pre-registered multi-layer audit of 32,519 outcomes on lefttosolve.com under the Codity
-  framework. The platform's Lean verification is real: CI compiles every submitted proof against
-  a pinned formal-conjectures checkout with cached Mathlib and rejects proofs depending on
-  sorryAx. Its attribution is synthetic: recorded model names do not correspond to public
-  models, and 89 of 100 commits to the human-review file belong to a single automated account,
-  with no author field per verdict. CI coverage is reported as a lower bound: the GitHub Actions API caps run counts at 2,500
-  and retrievable pagination at 300 records per day, so at least 6,800 files carry an
-  individual CI verdict against 32,519 outcomes; the true ratio is unknown and no
-  uncovered-share claim is made. Kernel execution of Lean
-  definitions succeeded on 3 of 3 correct executable anchors. Every reported number ships with
-  the per-record data needed to recompute it.
+  framework. The platform's Lean verification is real: CI compiles proof submissions routed
+  through check-proof.yml (and the batch path) against a pinned formal-conjectures checkout
+  with cached Mathlib, and rejects proofs whose axiom audit reports sorryAx. Its recorded
+  attribution is not externally verifiable: the model names in the API correspond to no
+  publicly released model as of December 2026, and 89 of 100 commits to the human-review file
+  belong to a single automated account, with no per-verdict author field and part of the
+  verdict text declaring AI review outright. CI coverage is reported as a lower bound: the
+  GitHub Actions API caps run counts at 2,500 and retrievable pagination at 300 records per
+  day, so at least 6,800 files carry an individual CI verdict against 32,519 outcomes; the
+  true ratio is unknown and no uncovered-share claim is made. Kernel execution of Lean
+  definitions succeeded on 3 of 3 correct executable anchors. Every reported number ships
+  with the per-record data needed to recompute it.
 authors:
-  - name: "Dyachkov, Mikhail"
-    given-names: "Mikhail"
+  - given-names: "Mikhail"
     family-names: "Dyachkov"
     alias: "mif4x4"
-version: "1.0.0"
-date-released: "2026-12-04"
-year: 2026
+version: "1.0.2"
+date-released: "2026-12-05"
 url: "https://github.com/mif4x4/lefttosolve-audit"
 repository-code: "https://github.com/mif4x4/lefttosolve-audit"
 doi: "10.5281/zenodo.24860713"
@@ -33,7 +33,7 @@ identifiers:
     value: "10.5281/zenodo.24860714"
     description: "Version DOI - v1.0.0 as archived"
 keywords:
-  - Lean 4
+  - lean4
   - formal verification
   - provenance
   - research integrity
@@ -44,8 +44,20 @@ keywords:
 references:
   - type: software
     title: "Codity v1.0.0 - base specification"
+    authors:
+      - given-names: "Mikhail"
+        family-names: "Dyachkov"
     doi: "10.5281/zenodo.23681953"
-  - type: software
+  - type: data
     title: "Measuring the Gap: Formal vs Semantic Validity in AI-Generated Mathematics"
+    authors:
+      - given-names: "Mikhail"
+        family-names: "Dyachkov"
     doi: "10.5281/zenodo.24555576"
+  - type: data
+    title: "Measuring the Gap in Declarative Math Catalogs: Independent Literature and Provenance Audit of the Erdos Problems Census"
+    authors:
+      - given-names: "Mikhail"
+        family-names: "Dyachkov"
+    doi: "10.5281/zenodo.24860711"
 license: Apache-2.0
