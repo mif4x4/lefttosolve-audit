@@ -3,6 +3,7 @@
 **Multi-Layer Audit of the lefttosolve / open-math-agents Platform**
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24860713.svg)](https://doi.org/10.5281/zenodo.24860713)
 [![Codity](https://img.shields.io/badge/framework-Codity%20v1.0.0-informational)](https://doi.org/10.5281/zenodo.23681953)
 
 **Pre-registered empirical audit of 32,519 outcomes** on `lefttosolve.com` /
@@ -390,6 +391,11 @@ inputs were network state (GitHub API responses, OEIS records), the responses ar
 
 **Manifest scope.** `MANIFEST_SHA256.txt` covers every file except itself, hashed as committed with
 LF line endings (`.gitattributes` sets `* -text`), so hashes survive a clone on any platform.
+
+## Citation
+
+**DOI: [10.5281/zenodo.24860713](https://doi.org/10.5281/zenodo.24860713)** (concept DOI, always resolves to the latest version).
+Version v1.0.0 is archived as [10.5281/zenodo.24860714](https://doi.org/10.5281/zenodo.24860714).
 
 ## Related Audits & Citation
 

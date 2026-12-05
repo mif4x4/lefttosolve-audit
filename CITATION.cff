@@ -8,9 +8,10 @@ abstract: >-
   a pinned formal-conjectures checkout with cached Mathlib and rejects proofs depending on
   sorryAx. Its attribution is synthetic: recorded model names do not correspond to public
   models, and 89 of 100 commits to the human-review file belong to a single automated account,
-  with no author field per verdict. CI coverage of outcomes is measured at approximately 6,788
-  verified files against 32,519 outcomes (79.1 percent without a dedicated check), explained by
-  the outcome taxonomy rather than presented as evidence of fabrication. Kernel execution of Lean
+  with no author field per verdict. CI coverage is reported as a lower bound: the GitHub Actions API caps run counts at 2,500
+  and retrievable pagination at 300 records per day, so at least 6,800 files carry an
+  individual CI verdict against 32,519 outcomes; the true ratio is unknown and no
+  uncovered-share claim is made. Kernel execution of Lean
   definitions succeeded on 3 of 3 correct executable anchors. Every reported number ships with
   the per-record data needed to recompute it.
 authors:
@@ -23,6 +24,14 @@ date-released: "2026-12-04"
 year: 2026
 url: "https://github.com/mif4x4/lefttosolve-audit"
 repository-code: "https://github.com/mif4x4/lefttosolve-audit"
+doi: "10.5281/zenodo.24860713"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24860713"
+    description: "Concept DOI - always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.24860714"
+    description: "Version DOI - v1.0.0 as archived"
 keywords:
   - Lean 4
   - formal verification
