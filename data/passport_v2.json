@@ -1,0 +1,277 @@
+{
+ "schema_version": "2.0",
+ "phase": "L4-close",
+ "generated_at": "2026-12-04T10:59:33",
+ "basis": "Сводный материал 04.12.2026 + ТЗ L4-CLOSE",
+ "author_contact_for_release": "horizondevel@gmail.com",
+ "theory_reference_doi": "10.5281/zenodo.23681953",
+ "profiles": {
+  "P_D": {
+   "platform": "lefttosolve.com / github.com/lefttosolve2/open-math-agents",
+   "repo_facts": {
+    "created_at": "2026-11-25T15:20:46Z",
+    "pushed_at": "2026-12-04T04:23:37Z",
+    "size_kb": 2731194,
+    "stars": 286,
+    "forks": 4447,
+    "open_issues": 58392,
+    "language": "Lean",
+    "license": "Apache-2.0",
+    "org_created_at": "2026-11-28T08:17:49Z",
+    "org_public_repos": 1,
+    "org_followers": 16,
+    "fork_to_star_ratio": 15.55,
+    "age_days": 9,
+    "anomaly_note": "4 447 форков при 286 звёздах и 16 подписчиках за 9 дней жизни; отношение форков к звёздам = 15,5 — не встречается у органических проектов."
+   },
+   "fictive_model_names": {
+    "examples": [
+     "claude-opus-5-5",
+     "claude-fable-5-2",
+     "gpt-6.2-astra",
+     "gpt-6.2-sol",
+     "gemini-4-neon-xhigh",
+     "Gemini 4 Neon",
+     "GPT-6"
+    ],
+    "counts": {
+     "claude-opus-5-5": 7165,
+     "claude-fable-5-2": 5232,
+     "gpt-6.2-astra": 3409,
+     "None": 1949,
+     "gpt-6.2-sol": 1868,
+     "unknown": 1785,
+     "gemini-4-neon-xhigh": 782,
+     "Gemini 4 Neon": 732
+    },
+    "note": "Ни одно из имён не соответствует публично существующим моделям на 12.2026. Атрибуция исполнения не верифицируема извне."
+   },
+   "agents": {
+    "claude-code": 15442,
+    "codex": 7452,
+    "antigravity": 4600,
+    "None": 977,
+    "reduction": 841
+   },
+   "schema_defect": "Поле `agent` содержит значение `reduction` у 841 записи — туда попало значение поля kind, а не идентификатор агента.",
+   "ci_audit": {
+    "check_proof_runs_in_window_2026_11_26_12_03": 2500,
+    "check_proof_total_count": 40000,
+    "batch_check_runs_in_window": 67,
+    "runs_by_day_observed": {
+     "2026-12-02": 397,
+     "2026-12-03": 3
+    },
+    "median_duration_s": 111.0,
+    "p90_duration_s": 173.0,
+    "conclusions_sample100": {
+     "success": 74,
+     "skipped": 21,
+     "startup_failure": 3,
+     "failure": 2
+    },
+    "logs_api_status": 403,
+    "logs_api_reason": "Must have admin rights to Repository.",
+    "jobs_api_available": true,
+    "jobs_with_compile_step": 15,
+    "jobs_total_probed": 18,
+    "compile_step_durations_s": [
+     22.0,
+     16.0,
+     21.0,
+     16.0,
+     24.0,
+     24.0,
+     25.0,
+     19.0,
+     8.0,
+     47.0,
+     26.0,
+     19.0,
+     25.0,
+     66.0,
+     17.0
+    ],
+    "verdict": "CI_REAL_COMPILATION_CONFIRMED",
+    "verdict_basis": "В каждом проверенном прогоне присутствует шаг 'Compile and audit axioms' со статусом success; длительность шага 8–66 с (медиана ≈21 с). Логи (403) недоступны, поэтому содержимое компиляции не читалось — только факт и тайминг."
+   },
+   "review_independence": {
+    "n_verdicts_unique": 9183,
+    "n_in_api_solved": 8791,
+    "author_field_in_records": false,
+    "file_commit_authors": {
+     "claude": 89,
+     "Guillaume B": 9,
+     "Guillaume BAUD": 2
+    },
+    "claude_share_of_file_commits": 0.89,
+    "org_public_members": [],
+    "verdict": "INDEPENDENCE_NOT_CONFIRMED",
+    "verdict_basis": "Независимость оси open_review НЕ подтверждена. Записи вердиктов не содержат поля автора (только date/pr/evidence/reason|note), поэтому атрибуция вердикта конкретному лицу внутри файла невозможна в принципе. История коммитов самого файла: 89 из 100 (89.0%) — аккаунт 'claude'; организация lefttosolve2 не публикует участников. Следовательно ось human-ревью является внутренним слоем платформы, а не внешним независимым аудитом.",
+    "ai_review_disclosure_in_reasons": "В части reason/note дословно указано: «Night audit of 29-30 Nov (AI reviewers; open to challenge, a maintainer…)» — то есть часть человеческих вердиктов открыто помечена как внесённая ИИ-ревьюерами."
+   }
+  },
+  "P_M": {
+   "ci_compilation_reality": {
+    "workflow": "check-proof.yml (9 439 байт)",
+    "pinned_upstream": "google-deepmind/formal-conjectures @ data/catalog.json:meta.upstreamCommit",
+    "mathlib_cache": "actions/cache/restore + lake exe cache get",
+    "single_file_per_pr_enforced": true,
+    "duplicate_rejection": "already on main; замена только если короче на ≥5 % и ≥20 символов",
+    "timeout_min": 60,
+    "sorry_audit": "tools/check.sh ищет сообщение «depends on axioms»; sorryAx в выводе → rejected",
+    "statement_path_human_review": "для statements/ машинный вердикт только «компилируется», смысл проверяет человек"
+   },
+   "throughput_reality": {
+    "outcomes_api_solved": 32519,
+    "check_proof_runs_sampled": 400,
+    "check_proof_total_count_reported": 40000,
+    "check_proof_window_count": 2500,
+    "batch_runs_window": 67,
+    "avg_files_per_batch_run": 64.0,
+    "batch_files_est": 4288,
+    "ci_verified_files_est": 6788,
+    "outcomes_per_ci_verified_file": 4.79,
+    "uncovered_outcomes_est": 25731,
+    "uncovered_share_est": 0.7913,
+    "outcomes_per_day_needed": 5420.0,
+    "runs_per_day_observed_median": 3
+   },
+   "completed_vs_incomplete": {
+    "total_outcomes": 32519,
+    "reduction": 13557,
+    "pending": 6940,
+    "misstated": 1804,
+    "warmup": 82,
+    "known": 7520,
+    "open": 2616,
+    "incomplete_sum": 22301,
+    "incomplete_share": 0.6858,
+    "reduction_share": 0.4169,
+    "note": "41,7 % — reduction (шаг сведения: промежуточный вклад, НЕ мусор); 21,3 % — pending (незавершённые); 5,5 % — misstated (признанная ошибка формулировки). Явно завершённые решения: known 7 520 (23,1 %) и open 2 616 (8,0 %)."
+   },
+   "M2_connectivity": {
+    "lts_mean_imports_per_lean_file": 0.01,
+    "mathlib_mean_imports_per_unique_module": 3.833,
+    "mathlib_median": 3,
+    "mathlib_n_unique_modules": 4922,
+    "mathlib_n_declarations": 680821,
+    "ratio": 383.3
+   },
+   "kernel_execution_L2ce3": {
+    "n_pilot": 20,
+    "n_proved": 3,
+    "precision_all20": 0.15,
+    "precision_on_correct_anchor": 1.0,
+    "median_time_s": 0.68,
+    "classes": {
+     "ANCHOR_SEMANTIC_MISMATCH": 1,
+     "NONCOMPUTABLE(+Mathlib)": 7,
+     "PROVED": 3,
+     "NEEDS_MATHLIB": 9
+    },
+    "proved_ids": [
+     "oeis-a071284",
+     "oeis-a071286",
+     "oeis-a071288"
+    ],
+    "anchor_semantic_case": {
+     "id": "oeis-a008749",
+     "anchor": "bSeq",
+     "kernel_proved": "bSeq k = a(k+1) - a(k)"
+    },
+    "engine": "Lean 4.34.1 (user-space elan), Mathlib отсутствует"
+   },
+   "F3_instrument_status": {
+    "level": 0,
+    "role": "мягкий P_D-фильтр поиска кандидатов, без права вердикта",
+    "matrix_n": 8725,
+    "matrix": {
+     "known": {
+      "ECHO": 220,
+      "CONFIRMED_KNOWN": 0,
+      "INDEPENDENT": 4219,
+      "ОТКАЗ": 0
+     },
+     "confirmed": {
+      "ECHO": 262,
+      "CONFIRMED_KNOWN": 0,
+      "INDEPENDENT": 2354,
+      "ОТКАЗ": 0
+     },
+     "flagged": {
+      "ECHO": 21,
+      "CONFIRMED_KNOWN": 0,
+      "INDEPENDENT": 1649,
+      "ОТКАЗ": 0
+     }
+    },
+    "E1_known_to_ECHO": null,
+    "E2_confirmed_to_INDEPENDENT": null,
+    "confirmed_known_class": 0,
+    "max_para_score": 0.799091,
+    "para_threshold": 0.9798,
+    "degradation_proof": "para-score не достигает порога ни разу (max 0,799 < 0,9798) → CONFIRMED_KNOWN структурно = 0; инверсия E1: confirmed→ECHO 10,02 % > known→ECHO 4,96 %."
+   },
+   "coverage_mask": {
+    "fc_intersect_oeis": 0,
+    "openalex_oeis_found": 1,
+    "openalex_oeis_denominator": 6462,
+    "openalex_oeis_share": 0.0002,
+    "triangulation_dist_n_agree": {
+     "0": 135,
+     "1": 3493,
+     "2": 2833,
+     "3": 1
+    },
+    "full_4of4": 0,
+    "status": "OUT_OF_SCOPE",
+    "note": "4/4 = 0 — НЕ «провал плотности смысла», а отсутствие опор за пределами охвата: fc и oeis не пересекаются вовсе, OpenAlex почти не индексирует OEIS. Триангуляция ограничена сверху средой измерения."
+   }
+  }
+ },
+ "rejected_metrics": [
+  {
+   "metric": "scalar_R",
+   "lts_value": 0.98994,
+   "mathlib_value": 0.50704,
+   "reason_rejected": "Скаляр = (M1+M3+M5)/3 наследует дефекты M1 и M5, которые сами являются артефактом состава данных. Публиковать скаляр нельзя; допустим только вектор с caveats."
+  },
+  {
+   "metric": "M1_concreteness",
+   "lts_value": 1.0,
+   "mathlib_value": 0.28765,
+   "reason_rejected": "У lts abstract = 0 ПО ПОСТРОЕНИЮ словаря; масса concrete = 11 357 из 11 361 приходится на семейство Oeis (префикс 'oeis-aNNNNNN' трактуется как конкретный терм). 65,06 % записей вообще вне словаря. Сравнение 1,0 vs 0,288 измеряет формат идентификатора, не содержание."
+  },
+  {
+   "metric": "M5_close_to_3d_world",
+   "lts_value": 0.99982,
+   "mathlib_value": 0.31546,
+   "reason_rejected": "Тот же артефакт: 11 361 concrete, abstract = 2. Метрика не отличает «предметную математику» от «префикса A-номера»."
+  },
+  {
+   "metric": "M4_temporal",
+   "lts_value": "n=6 (частично, 10,2 % охвата)",
+   "mathlib_value": "нет данных",
+   "reason_rejected": "Остановлен стоп-линией 429 и отсутствием дат у mathlib. На n=6 распределение нерепрезентативно; в публикацию не идёт."
+  }
+ ],
+ "reformulated": {
+  "M_OEIS_3": {
+   "old_wording": "110/548 = 20,07 % — «последовательность известна»",
+   "new_wording": "Object Grounding: Lean-определение воспроизводит термы целевой последовательности OEIS",
+   "value": "110 / 548 = 0,20073",
+   "numerator": 110,
+   "denominator": 548,
+   "meaning": "Доказывает, что формализация привязана к своему объекту (термы совпали с эталоном oeis.org). НЕ является признаком пересказа литературы и НЕ является оценкой новизны теоремы.",
+   "scope_note": "Все 110 — записи с вердиктом confirmed и OEIS-состоянием exists; остальные 438 извлечённых — confirmed без OEIS-совпадения префикса."
+  },
+  "M2_comparison": {
+   "old_wording": "0,010 vs 4,708 (импорты)",
+   "new_wording": "0,010 импортов на .lean-файл (lts, n=2223) vs 3.833 импортов на уникальный модуль (mathlib, n=4922 модулей из 680821 деклараций)",
+   "unit_note": "Сравнение 0.010 (lts: импорты на .lean-файл, n=2223) против mathlib пересчитано на ЕДИНИЦУ «уникальный модуль» — в Lean 4 модуль = файл, поэтому это максимально близкое выравнивание без скачивания исходников. Остаточная несопоставимость: lts-файлы почти автономны (медиана 0), mathlib-модули имеют развитую сеть импортов.",
+   "remaining_caveat": "Полное выравнивание на «файлы Mathlib» невозможно без скачивания исходников (запрещено). Остаточная несопоставимость сохраняется и помечена явно."
+  }
+ },
+ "disclaimer": "Паспорт разделён на два независимых профиля. P_D описывает происхождение данных (включая вымышленную атрибуцию моделей), P_M — материально проверяемые артефакты. Публикуемая часть — P_M; P_D публикуется как обязательное разоблачение происхождения. Стенд не сертифицирует математическую новизну и не претендует на статус оракула."
+}

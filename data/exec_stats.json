@@ -1,0 +1,348 @@
+{
+ "n_pilot": 20,
+ "M3_1_precision_all20": 0.15,
+ "M3_1_precision_executable": 0.75,
+ "n_proved": 3,
+ "n_executable": 4,
+ "M3_2_classes": {
+  "ANCHOR_SEMANTIC_MISMATCH": 1,
+  "NONCOMPUTABLE(+Mathlib)": 7,
+  "PROVED": 3,
+  "NEEDS_MATHLIB": 9
+ },
+ "M3_3_median_time_s": 0.68,
+ "M3_3_times": [
+  0.68,
+  0.78,
+  0.44
+ ],
+ "M3_4_contradictions": 0,
+ "M3_4_detail": [],
+ "rows": [
+  {
+   "pid": "oeis-a008749",
+   "skip": "E_ANCHOR_MISMATCH",
+   "anchor": "bSeq",
+   "anchor_candidates": [
+    "bSeq"
+   ],
+   "env_ok": true,
+   "time": 0.43,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "ANCHOR_SEMANTIC_MISMATCH"
+  },
+  {
+   "pid": "oeis-a024849",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a",
+    "gf"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "S",
+    "a",
+    "gf"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a028841",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "a"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a063656",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a",
+    "IsTri"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "a"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a071284",
+   "skip": "E6_EXEC_OK",
+   "anchor": "denominatorAt",
+   "anchor_candidates": [
+    "denominatorAt"
+   ],
+   "env_ok": true,
+   "time": 0.68,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "PROVED"
+  },
+  {
+   "pid": "oeis-a071286",
+   "skip": "E6_EXEC_OK",
+   "anchor": "denominatorAt",
+   "anchor_candidates": [
+    "denominatorAt"
+   ],
+   "env_ok": true,
+   "time": 0.78,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "PROVED"
+  },
+  {
+   "pid": "oeis-a071288",
+   "skip": "E6_EXEC_OK",
+   "anchor": "denominatorAt",
+   "anchor_candidates": [
+    "denominatorAt"
+   ],
+   "env_ok": true,
+   "time": 0.44,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "PROVED"
+  },
+  {
+   "pid": "oeis-a089696",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "allProductsPrime",
+   "anchor_candidates": [
+    "allProductsPrime"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a165640",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a187050",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "term",
+   "anchor_candidates": [
+    "term"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a202253",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "arrays",
+    "a"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a212495",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "evenDigits",
+   "anchor_candidates": [
+    "evenDigits",
+    "oddDigits"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a227719",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "s",
+    "a"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a227720",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "s",
+    "a"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  },
+  {
+   "pid": "oeis-a228254",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a241967",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a249964",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a250062",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a269811",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [],
+   "target_noncomp": false,
+   "is_noncomp_any": false,
+   "uses_mathlib": true,
+   "class": "NEEDS_MATHLIB"
+  },
+  {
+   "pid": "oeis-a269910",
+   "skip": "E_NEEDS_MATHLIB",
+   "anchor": "a",
+   "anchor_candidates": [
+    "a",
+    "A"
+   ],
+   "env_ok": false,
+   "time": null,
+   "noncomputable_defs": [
+    "count",
+    "a",
+    "A"
+   ],
+   "target_noncomp": true,
+   "is_noncomp_any": true,
+   "uses_mathlib": true,
+   "class": "NONCOMPUTABLE(+Mathlib)"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+﻿# Preserve bytes exactly: every file hash in MANIFEST_SHA256.txt must survive clone.
+* -text

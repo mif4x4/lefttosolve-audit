@@ -1,0 +1,92 @@
+{
+ "started": "2026-12-04T10:54:34",
+ "runs_fetched": 400,
+ "by_day": {
+  "2026-12-02": 397,
+  "2026-12-03": 3
+ },
+ "date_min": "2026-12-02T06:29:18Z",
+ "date_max": "2026-12-03T18:55:15Z",
+ "runs_per_day_median": 3,
+ "runs_per_day_mean": 3.0,
+ "files_per_batch_samples": [
+  {
+   "run_id": 46855074762,
+   "n_jobs": 66,
+   "n_check_jobs": 64
+  },
+  {
+   "run_id": 46841681735,
+   "n_jobs": 66,
+   "n_check_jobs": 64
+  }
+ ],
+ "throughput": {
+  "outcomes_api_solved": 32519,
+  "check_proof_runs_sampled": 400,
+  "check_proof_total_count_reported": 40000,
+  "check_proof_window_count": 2500,
+  "batch_runs_window": 67,
+  "avg_files_per_batch_run": 64.0,
+  "batch_files_est": 4288,
+  "ci_verified_files_est": 6788,
+  "outcomes_per_ci_verified_file": 4.79,
+  "uncovered_outcomes_est": 25731,
+  "uncovered_share_est": 0.7913,
+  "outcomes_per_day_needed": 5420.0,
+  "runs_per_day_observed_median": 3
+ },
+ "requests": [
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status",
+   "status": 200,
+   "bytes": 1310410,
+   "remaining": "24",
+   "date": "Fri, 04 Dec 2026 06:54:38 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status",
+   "status": 200,
+   "bytes": 1310123,
+   "remaining": "23",
+   "date": "Fri, 04 Dec 2026 06:54:40 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status",
+   "status": 200,
+   "bytes": 1316579,
+   "remaining": "22",
+   "date": "Fri, 04 Dec 2026 06:54:43 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status",
+   "status": 200,
+   "bytes": 1316335,
+   "remaining": "21",
+   "date": "Fri, 04 Dec 2026 06:54:49 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status",
+   "status": 502,
+   "bytes": 32,
+   "remaining": "20",
+   "date": "Fri, 04 Dec 2026 06:55:00 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46855074762/jobs?per_page=100",
+   "status": 200,
+   "bytes": 2303337,
+   "remaining": "19",
+   "date": "Fri, 04 Dec 2026 06:55:09 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46841681735/jobs?per_page=100",
+   "status": 200,
+   "bytes": 2303337,
+   "remaining": "18",
+   "date": "Fri, 04 Dec 2026 06:55:19 GMT"
+  }
+ ],
+ "n_requests": 7,
+ "bytes_total": 9860153
+}

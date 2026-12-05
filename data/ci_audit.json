@@ -1,0 +1,2854 @@
+{
+ "started": "2026-12-04T10:50:32",
+ "repo": "lefttosolve2/open-math-agents",
+ "window": "2026-11-26..2026-12-03",
+ "limits": {
+  "max_requests": 30
+ },
+ "window_total_check_proof": 2500,
+ "window_total_batch_check": 67,
+ "pool_size": 400,
+ "pool_pages": 4,
+ "pool_by_day": {
+  "2026-12-02": 397,
+  "2026-12-03": 3
+ },
+ "sample_n": 100,
+ "sample_alloc": {
+  "2026-12-02": 97,
+  "2026-12-03": 3
+ },
+ "sample": [
+  {
+   "run_id": 46836447911,
+   "created_at": "2026-12-02T07:53:48Z",
+   "updated_at": "2026-12-02T07:55:11Z",
+   "duration_s": 83.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Mik-pe",
+   "head_branch": "oma/oeis-a364178",
+   "run_number": 162266
+  },
+  {
+   "run_id": 46826386782,
+   "created_at": "2026-12-02T06:39:44Z",
+   "updated_at": "2026-12-02T06:41:44Z",
+   "duration_s": 120.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/Erdos325.erdos_325.variants.wooley.R2.H1",
+   "run_number": 161996
+  },
+  {
+   "run_id": 46825277621,
+   "created_at": "2026-12-02T06:31:13Z",
+   "updated_at": "2026-12-02T06:33:30Z",
+   "duration_s": 137.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "QFOI",
+   "head_branch": "oma/Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R3.H3.R2.H3",
+   "run_number": 161951
+  },
+  {
+   "run_id": 46844583345,
+   "created_at": "2026-12-02T08:47:27Z",
+   "updated_at": "2026-12-02T08:49:55Z",
+   "duration_s": 148.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Mik-pe",
+   "head_branch": "oma/oeis-a287519",
+   "run_number": 162319
+  },
+  {
+   "run_id": 46828118862,
+   "created_at": "2026-12-02T06:52:55Z",
+   "updated_at": "2026-12-02T06:54:44Z",
+   "duration_s": 109.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "oma/Erdos1165.erdos_1165.R1.H1.R1.H1",
+   "run_number": 162079
+  },
+  {
+   "run_id": 46827741176,
+   "created_at": "2026-12-02T06:50:05Z",
+   "updated_at": "2026-12-02T06:52:11Z",
+   "duration_s": 126.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "MattGaiser",
+   "head_branch": "nolease/mo-280610",
+   "run_number": 162064
+  },
+  {
+   "run_id": 46827602894,
+   "created_at": "2026-12-02T06:49:01Z",
+   "updated_at": "2026-12-02T06:49:02Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "tenfef",
+   "head_branch": "oma/batch-20261202-064220-5f8a",
+   "run_number": 162053
+  },
+  {
+   "run_id": 46826743836,
+   "created_at": "2026-12-02T06:42:26Z",
+   "updated_at": "2026-12-02T06:42:27Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "ryanchard",
+   "head_branch": "oma/batch-20261202-063906-6f0b",
+   "run_number": 162010
+  },
+  {
+   "run_id": 46844370815,
+   "created_at": "2026-12-02T08:46:06Z",
+   "updated_at": "2026-12-02T08:49:19Z",
+   "duration_s": 193.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "AlexZander-666",
+   "head_branch": "oma/Erdos1191.erdos_1191.parts.ii.R2.H1.R1.H1.R1.H1.R1.H1",
+   "run_number": 162317
+  },
+  {
+   "run_id": 46826235676,
+   "created_at": "2026-12-02T06:38:32Z",
+   "updated_at": "2026-12-02T06:38:43Z",
+   "duration_s": 11.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "Skywardeyes",
+   "head_branch": "oma/draft-batch-mo-489362",
+   "run_number": 161991
+  },
+  {
+   "run_id": 46838441732,
+   "created_at": "2026-12-02T08:07:32Z",
+   "updated_at": "2026-12-02T08:07:32Z",
+   "duration_s": 0.0,
+   "conclusion": "startup_failure",
+   "event": "pull_request",
+   "actor": "bouchetcyril-commits",
+   "head_branch": "oma/batch-20261202-074312-6578",
+   "run_number": 162285
+  },
+  {
+   "run_id": 46847379736,
+   "created_at": "2026-12-02T09:04:44Z",
+   "updated_at": "2026-12-02T09:06:35Z",
+   "duration_s": 111.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "julianibarz",
+   "head_branch": "oma/proof-mo-104837",
+   "run_number": 162333
+  },
+  {
+   "run_id": 46831772754,
+   "created_at": "2026-12-02T07:19:58Z",
+   "updated_at": "2026-12-02T07:22:06Z",
+   "duration_s": 128.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mkahugu",
+   "head_branch": "oma/short-oeis-a066385",
+   "run_number": 162218
+  },
+  {
+   "run_id": 46825999779,
+   "created_at": "2026-12-02T06:36:42Z",
+   "updated_at": "2026-12-02T06:38:38Z",
+   "duration_s": 116.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "DataCraftsmanAU",
+   "head_branch": "oma/oeis-a356037.R1.H2",
+   "run_number": 161983
+  },
+  {
+   "run_id": 46834004718,
+   "created_at": "2026-12-02T07:36:11Z",
+   "updated_at": "2026-12-02T07:36:12Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "anuragbhatnagar",
+   "head_branch": "oma/batch-20261202-072904-762b",
+   "run_number": 162241
+  },
+  {
+   "run_id": 46829199872,
+   "created_at": "2026-12-02T07:00:58Z",
+   "updated_at": "2026-12-02T07:03:02Z",
+   "duration_s": 124.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "dogaozden",
+   "head_branch": "oma/Green43.green_43.R1.H1",
+   "run_number": 162155
+  },
+  {
+   "run_id": 46825297343,
+   "created_at": "2026-12-02T06:31:23Z",
+   "updated_at": "2026-12-02T06:31:30Z",
+   "duration_s": 7.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "UberMetroid",
+   "head_branch": "oma/batch-20261201-200433-gr2",
+   "run_number": 161954
+  },
+  {
+   "run_id": 46825297298,
+   "created_at": "2026-12-02T06:31:23Z",
+   "updated_at": "2026-12-02T06:33:10Z",
+   "duration_s": 107.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Qwer2077",
+   "head_branch": "oma/oeis-a065796-shorter",
+   "run_number": 161955
+  },
+  {
+   "run_id": 46826026434,
+   "created_at": "2026-12-02T06:36:55Z",
+   "updated_at": "2026-12-02T06:38:46Z",
+   "duration_s": 111.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xdaybreakerx",
+   "head_branch": "oma/arxiv-2508.08459",
+   "run_number": 161986
+  },
+  {
+   "run_id": 46827583240,
+   "created_at": "2026-12-02T06:48:51Z",
+   "updated_at": "2026-12-02T06:50:04Z",
+   "duration_s": 73.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "yhay81",
+   "head_branch": "oma/mo-338935-refiled",
+   "run_number": 162050
+  },
+  {
+   "run_id": 46827696170,
+   "created_at": "2026-12-02T06:49:44Z",
+   "updated_at": "2026-12-02T06:51:33Z",
+   "duration_s": 109.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "signed/mo-371502",
+   "run_number": 162058
+  },
+  {
+   "run_id": 46830187039,
+   "created_at": "2026-12-02T07:08:11Z",
+   "updated_at": "2026-12-02T07:08:13Z",
+   "duration_s": 2.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "pankajarm",
+   "head_branch": "agy-batch-2",
+   "run_number": 162197
+  },
+  {
+   "run_id": 46834490024,
+   "created_at": "2026-12-02T07:39:47Z",
+   "updated_at": "2026-12-02T07:39:48Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/batch-1202-073509",
+   "run_number": 162247
+  },
+  {
+   "run_id": 46825278870,
+   "created_at": "2026-12-02T06:31:14Z",
+   "updated_at": "2026-12-02T06:33:19Z",
+   "duration_s": 125.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/Green59.green_59.R1.H1",
+   "run_number": 161952
+  },
+  {
+   "run_id": 46833183142,
+   "created_at": "2026-12-02T07:30:19Z",
+   "updated_at": "2026-12-02T07:39:15Z",
+   "duration_s": 536.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "tharunekam",
+   "head_branch": "oma/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R1.H3.R1.H2",
+   "run_number": 162226
+  },
+  {
+   "run_id": 46827487721,
+   "created_at": "2026-12-02T06:48:06Z",
+   "updated_at": "2026-12-02T06:49:26Z",
+   "duration_s": 80.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "gdyan2022",
+   "head_branch": "oma2/wp-in-parallelohedron.R1",
+   "run_number": 162040
+  },
+  {
+   "run_id": 46842482468,
+   "created_at": "2026-12-02T08:34:07Z",
+   "updated_at": "2026-12-02T08:34:07Z",
+   "duration_s": 0.0,
+   "conclusion": "startup_failure",
+   "event": "pull_request",
+   "actor": "julianibarz",
+   "head_branch": "oma/proof-oeis-a270616.R1.H2",
+   "run_number": 162305
+  },
+  {
+   "run_id": 46836996138,
+   "created_at": "2026-12-02T07:57:40Z",
+   "updated_at": "2026-12-02T08:05:48Z",
+   "duration_s": 488.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "sen355",
+   "head_branch": "shortproof-mo81628",
+   "run_number": 162271
+  },
+  {
+   "run_id": 46840510789,
+   "created_at": "2026-12-02T08:21:20Z",
+   "updated_at": "2026-12-02T08:23:34Z",
+   "duration_s": 134.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "artnoage",
+   "head_branch": "oma/arxiv-2310.04164.R1",
+   "run_number": 162298
+  },
+  {
+   "run_id": 46846114778,
+   "created_at": "2026-12-02T08:57:01Z",
+   "updated_at": "2026-12-02T08:57:02Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "jeroenwollaars",
+   "head_branch": "oma/batch-20261202-070919-0e80",
+   "run_number": 162324
+  },
+  {
+   "run_id": 46829192803,
+   "created_at": "2026-12-02T07:00:55Z",
+   "updated_at": "2026-12-02T07:02:18Z",
+   "duration_s": 83.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "gdyan2022",
+   "head_branch": "oma2/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimen",
+   "run_number": 162153
+  },
+  {
+   "run_id": 46827589426,
+   "created_at": "2026-12-02T06:48:54Z",
+   "updated_at": "2026-12-02T06:50:00Z",
+   "duration_s": 66.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/oeis-a240222-pf",
+   "run_number": 162051
+  },
+  {
+   "run_id": 46829412235,
+   "created_at": "2026-12-02T07:02:31Z",
+   "updated_at": "2026-12-02T07:08:47Z",
+   "duration_s": 376.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "AlexZander-666",
+   "head_branch": "oma/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H4.R1.H3.R1.H3.R1.H4",
+   "run_number": 162168
+  },
+  {
+   "run_id": 46834000533,
+   "created_at": "2026-12-02T07:36:09Z",
+   "updated_at": "2026-12-02T07:37:56Z",
+   "duration_s": 107.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Vigants",
+   "head_branch": "oma/Erdos983.erdos_983.parts.i",
+   "run_number": 162240
+  },
+  {
+   "run_id": 46828123550,
+   "created_at": "2026-12-02T06:52:57Z",
+   "updated_at": "2026-12-02T06:55:22Z",
+   "duration_s": 145.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "fastnormal1",
+   "head_branch": "oma/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1",
+   "run_number": 162081
+  },
+  {
+   "run_id": 46825080252,
+   "created_at": "2026-12-02T06:29:51Z",
+   "updated_at": "2026-12-02T06:29:52Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "apocsupply",
+   "head_branch": "oma/batch-20261202-061950-0927",
+   "run_number": 161942
+  },
+  {
+   "run_id": 46827140484,
+   "created_at": "2026-12-02T06:45:25Z",
+   "updated_at": "2026-12-02T06:52:31Z",
+   "duration_s": 426.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/oeis-a004277.R2.H1-pf",
+   "run_number": 162020
+  },
+  {
+   "run_id": 46840272468,
+   "created_at": "2026-12-02T08:19:48Z",
+   "updated_at": "2026-12-02T08:19:55Z",
+   "duration_s": 7.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "qihongl",
+   "head_branch": "oma/number-theory-20261202",
+   "run_number": 162296
+  },
+  {
+   "run_id": 46845662078,
+   "created_at": "2026-12-02T08:54:12Z",
+   "updated_at": "2026-12-02T08:54:20Z",
+   "duration_s": 8.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "deepqntm",
+   "head_branch": "batch-astra-proofs-12-20261202",
+   "run_number": 162321
+  },
+  {
+   "run_id": 46828702999,
+   "created_at": "2026-12-02T06:57:17Z",
+   "updated_at": "2026-12-02T06:59:06Z",
+   "duration_s": 109.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "max-otc",
+   "head_branch": "oma-proof/mo-211574",
+   "run_number": 162113
+  },
+  {
+   "run_id": 46841049085,
+   "created_at": "2026-12-02T08:24:54Z",
+   "updated_at": "2026-12-02T08:26:22Z",
+   "duration_s": 88.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "gdyan2022",
+   "head_branch": "oma2/mo-450427.R1",
+   "run_number": 162301
+  },
+  {
+   "run_id": 46827064924,
+   "created_at": "2026-12-02T06:44:53Z",
+   "updated_at": "2026-12-02T06:46:45Z",
+   "duration_s": 112.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Aijy0264561",
+   "head_branch": "oma/oeis-a260409",
+   "run_number": 162018
+  },
+  {
+   "run_id": 46827577141,
+   "created_at": "2026-12-02T06:48:48Z",
+   "updated_at": "2026-12-02T06:51:18Z",
+   "duration_s": 150.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "hafidh561",
+   "head_branch": "oma/oeis-a139772.R1.H1",
+   "run_number": 162049
+  },
+  {
+   "run_id": 46828668839,
+   "created_at": "2026-12-02T06:57:01Z",
+   "updated_at": "2026-12-02T06:58:56Z",
+   "duration_s": 115.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xdaybreakerx",
+   "head_branch": "oma/mo-506971",
+   "run_number": 162111
+  },
+  {
+   "run_id": 46846403164,
+   "created_at": "2026-12-02T08:58:50Z",
+   "updated_at": "2026-12-02T08:58:51Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "UberMetroid",
+   "head_branch": "oma/batch-20261201-200433-gr2",
+   "run_number": 162327
+  },
+  {
+   "run_id": 46844379368,
+   "created_at": "2026-12-02T08:46:09Z",
+   "updated_at": "2026-12-02T08:48:37Z",
+   "duration_s": 148.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "MattGaiser",
+   "head_branch": "nolease/mo-250617",
+   "run_number": 162318
+  },
+  {
+   "run_id": 46829028509,
+   "created_at": "2026-12-02T06:59:50Z",
+   "updated_at": "2026-12-02T07:02:08Z",
+   "duration_s": 138.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Acelogic",
+   "head_branch": "oma/itp-shannon-capacity-c7.R2.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+   "run_number": 162133
+  },
+  {
+   "run_id": 46826140194,
+   "created_at": "2026-12-02T06:37:47Z",
+   "updated_at": "2026-12-02T06:37:48Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "ryanchard",
+   "head_branch": "oma/batch-20261202-063130-796e",
+   "run_number": 161988
+  },
+  {
+   "run_id": 46828867685,
+   "created_at": "2026-12-02T06:58:34Z",
+   "updated_at": "2026-12-02T07:00:29Z",
+   "duration_s": 115.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "julianibarz",
+   "head_branch": "oma/proof-mo-368865",
+   "run_number": 162122
+  },
+  {
+   "run_id": 46828727898,
+   "created_at": "2026-12-02T06:57:29Z",
+   "updated_at": "2026-12-02T06:58:59Z",
+   "duration_s": 90.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/CunninghamChain.infinitely_many_firstKind_chains.R2.H2-pf",
+   "run_number": 162115
+  },
+  {
+   "run_id": 46834606662,
+   "created_at": "2026-12-02T07:40:37Z",
+   "updated_at": "2026-12-02T07:42:28Z",
+   "duration_s": 111.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "yhay81",
+   "head_branch": "oma/mo-168721-refiled",
+   "run_number": 162248
+  },
+  {
+   "run_id": 46827989794,
+   "created_at": "2026-12-02T06:51:56Z",
+   "updated_at": "2026-12-02T06:53:44Z",
+   "duration_s": 108.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "DataCraftsmanAU",
+   "head_branch": "oma/Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R1.H3.R3.H2",
+   "run_number": 162074
+  },
+  {
+   "run_id": 46825478074,
+   "created_at": "2026-12-02T06:32:43Z",
+   "updated_at": "2026-12-02T06:34:07Z",
+   "duration_s": 84.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "oma/oeis-a288139.R1.H1",
+   "run_number": 161961
+  },
+  {
+   "run_id": 46829535800,
+   "created_at": "2026-12-02T07:03:27Z",
+   "updated_at": "2026-12-02T07:05:19Z",
+   "duration_s": 112.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/mo-159481-pf",
+   "run_number": 162174
+  },
+  {
+   "run_id": 46830930126,
+   "created_at": "2026-12-02T07:13:42Z",
+   "updated_at": "2026-12-02T07:16:01Z",
+   "duration_s": 139.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "muhuuh",
+   "head_branch": "oma/oeis-a245769.R1.H1",
+   "run_number": 162213
+  },
+  {
+   "run_id": 46826563083,
+   "created_at": "2026-12-02T06:41:02Z",
+   "updated_at": "2026-12-02T06:43:25Z",
+   "duration_s": 143.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "DataCraftsmanAU",
+   "head_branch": "oma/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H1.R2.H1",
+   "run_number": 162002
+  },
+  {
+   "run_id": 46829010112,
+   "created_at": "2026-12-02T06:59:41Z",
+   "updated_at": "2026-12-02T07:01:30Z",
+   "duration_s": 109.0,
+   "conclusion": "failure",
+   "event": "pull_request",
+   "actor": "max-otc",
+   "head_branch": "oma-proof/oeis-a142240",
+   "run_number": 162132
+  },
+  {
+   "run_id": 46825935251,
+   "created_at": "2026-12-02T06:36:13Z",
+   "updated_at": "2026-12-02T06:38:28Z",
+   "duration_s": 135.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/Erdos1052.erdos_1052.R33.H1-pf",
+   "run_number": 161979
+  },
+  {
+   "run_id": 46832619164,
+   "created_at": "2026-12-02T07:26:10Z",
+   "updated_at": "2026-12-02T07:26:11Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "LoudCiccio",
+   "head_branch": "mo-306797-formalization-dec2",
+   "run_number": 162221
+  },
+  {
+   "run_id": 46828196094,
+   "created_at": "2026-12-02T06:53:28Z",
+   "updated_at": "2026-12-02T06:54:55Z",
+   "duration_s": 87.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "kenja-b",
+   "head_branch": "oma/mo-483771",
+   "run_number": 162089
+  },
+  {
+   "run_id": 46835823196,
+   "created_at": "2026-12-02T07:49:23Z",
+   "updated_at": "2026-12-02T07:51:37Z",
+   "duration_s": 134.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "artnoage",
+   "head_branch": "oma/arxiv-2109.03767.R1",
+   "run_number": 162260
+  },
+  {
+   "run_id": 46835421018,
+   "created_at": "2026-12-02T07:46:28Z",
+   "updated_at": "2026-12-02T07:46:36Z",
+   "duration_s": 8.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "jh005479-sudo",
+   "head_branch": "oma/batch-20261202-073453-67c6",
+   "run_number": 162255
+  },
+  {
+   "run_id": 46828951744,
+   "created_at": "2026-12-02T06:59:13Z",
+   "updated_at": "2026-12-02T07:01:22Z",
+   "duration_s": 129.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Lexovian",
+   "head_branch": "oma/Erdos30.erdos_30.R1.H1.R3",
+   "run_number": 162124
+  },
+  {
+   "run_id": 46833529461,
+   "created_at": "2026-12-02T07:32:46Z",
+   "updated_at": "2026-12-02T07:34:39Z",
+   "duration_s": 113.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "max-otc",
+   "head_branch": "oma-proof/oeis-a293700",
+   "run_number": 162234
+  },
+  {
+   "run_id": 46827432862,
+   "created_at": "2026-12-02T06:47:40Z",
+   "updated_at": "2026-12-02T06:50:33Z",
+   "duration_s": 173.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mushfique-dgist",
+   "head_branch": "oma-red2/e6b0ff4f0ca86e35",
+   "run_number": 162037
+  },
+  {
+   "run_id": 46825736488,
+   "created_at": "2026-12-02T06:34:41Z",
+   "updated_at": "2026-12-02T06:34:46Z",
+   "duration_s": 5.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "yuan3170-netizen",
+   "head_branch": "xs-shorter-blowupc5",
+   "run_number": 161974
+  },
+  {
+   "run_id": 46825484260,
+   "created_at": "2026-12-02T06:32:46Z",
+   "updated_at": "2026-12-02T06:34:39Z",
+   "duration_s": 113.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "yhay81",
+   "head_branch": "oma/mo-440172-refiled",
+   "run_number": 161962
+  },
+  {
+   "run_id": 46827614334,
+   "created_at": "2026-12-02T06:49:06Z",
+   "updated_at": "2026-12-02T06:49:07Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "uwe-schwarz",
+   "head_branch": "oma/batch-20261202-063837-0e63",
+   "run_number": 162055
+  },
+  {
+   "run_id": 46828179427,
+   "created_at": "2026-12-02T06:53:21Z",
+   "updated_at": "2026-12-02T06:55:31Z",
+   "duration_s": 130.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Vigants",
+   "head_branch": "oma/Erdos902.erdos_902.variants.erdos_lower",
+   "run_number": 162087
+  },
+  {
+   "run_id": 46837290593,
+   "created_at": "2026-12-02T07:59:47Z",
+   "updated_at": "2026-12-02T08:02:01Z",
+   "duration_s": 134.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "faddat",
+   "head_branch": "oma/oeis-a324245.R1.H2-pf",
+   "run_number": 162278
+  },
+  {
+   "run_id": 46843851366,
+   "created_at": "2026-12-02T08:42:53Z",
+   "updated_at": "2026-12-02T08:42:53Z",
+   "duration_s": 0.0,
+   "conclusion": "startup_failure",
+   "event": "pull_request",
+   "actor": "vince-gonzalez",
+   "head_branch": "oma/mo-145804",
+   "run_number": 162315
+  },
+  {
+   "run_id": 46826206147,
+   "created_at": "2026-12-02T06:38:18Z",
+   "updated_at": "2026-12-02T06:40:09Z",
+   "duration_s": 111.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "DataCraftsmanAU",
+   "head_branch": "oma/Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R3.H3.R2.H1",
+   "run_number": 161990
+  },
+  {
+   "run_id": 46838971150,
+   "created_at": "2026-12-02T08:11:02Z",
+   "updated_at": "2026-12-02T08:12:57Z",
+   "duration_s": 115.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "CydeWeys",
+   "head_branch": "oma/mo-485533",
+   "run_number": 162289
+  },
+  {
+   "run_id": 46840119057,
+   "created_at": "2026-12-02T08:18:45Z",
+   "updated_at": "2026-12-02T08:21:51Z",
+   "duration_s": 186.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "signed/mo-214461",
+   "run_number": 162295
+  },
+  {
+   "run_id": 46829419975,
+   "created_at": "2026-12-02T07:02:35Z",
+   "updated_at": "2026-12-02T07:04:55Z",
+   "duration_s": 140.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "JaviSoto",
+   "head_branch": "oma/mo-48357",
+   "run_number": 162171
+  },
+  {
+   "run_id": 46828972866,
+   "created_at": "2026-12-02T06:59:23Z",
+   "updated_at": "2026-12-02T07:00:37Z",
+   "duration_s": 74.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "julianibarz",
+   "head_branch": "oma/proof-mo-512788",
+   "run_number": 162125
+  },
+  {
+   "run_id": 46827186946,
+   "created_at": "2026-12-02T06:45:45Z",
+   "updated_at": "2026-12-02T06:47:01Z",
+   "duration_s": 76.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Alewawa",
+   "head_branch": "left-to-solve/d972466a349395052bb5ee04",
+   "run_number": 162022
+  },
+  {
+   "run_id": 46828987374,
+   "created_at": "2026-12-02T06:59:30Z",
+   "updated_at": "2026-12-02T07:01:38Z",
+   "duration_s": 128.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "dogaozden",
+   "head_branch": "oma/Erdos660.erdos_660.R2.H1",
+   "run_number": 162128
+  },
+  {
+   "run_id": 46828844587,
+   "created_at": "2026-12-02T06:58:23Z",
+   "updated_at": "2026-12-02T07:01:15Z",
+   "duration_s": 172.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mushfique-dgist",
+   "head_branch": "oma-red2/4031c0377214a2d3",
+   "run_number": 162120
+  },
+  {
+   "run_id": 46827519614,
+   "created_at": "2026-12-02T06:48:20Z",
+   "updated_at": "2026-12-02T06:50:39Z",
+   "duration_s": 139.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mushfique-dgist",
+   "head_branch": "oma-red2/f7830ef4979175e7",
+   "run_number": 162046
+  },
+  {
+   "run_id": 46828040702,
+   "created_at": "2026-12-02T06:52:19Z",
+   "updated_at": "2026-12-02T06:52:20Z",
+   "duration_s": 1.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "kraigadams",
+   "head_branch": "oma/batch-mo-129604",
+   "run_number": 162075
+  },
+  {
+   "run_id": 46825749977,
+   "created_at": "2026-12-02T06:34:48Z",
+   "updated_at": "2026-12-02T06:37:56Z",
+   "duration_s": 188.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mushfique-dgist",
+   "head_branch": "oma-prf2/4a41b02c5a9d0383",
+   "run_number": 161975
+  },
+  {
+   "run_id": 46834778196,
+   "created_at": "2026-12-02T07:41:54Z",
+   "updated_at": "2026-12-02T07:44:08Z",
+   "duration_s": 134.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mkahugu",
+   "head_branch": "oma/short-oeis-a246423",
+   "run_number": 162250
+  },
+  {
+   "run_id": 46827258904,
+   "created_at": "2026-12-02T06:46:18Z",
+   "updated_at": "2026-12-02T06:46:27Z",
+   "duration_s": 9.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "ryanchard",
+   "head_branch": "oma/batch-20261202-064157-3a59",
+   "run_number": 162026
+  },
+  {
+   "run_id": 46830905298,
+   "created_at": "2026-12-02T07:13:32Z",
+   "updated_at": "2026-12-02T07:15:18Z",
+   "duration_s": 106.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "fundedkaizen",
+   "head_branch": "oma/mo-363120.R1.H2.R1.H2",
+   "run_number": 162212
+  },
+  {
+   "run_id": 46846897674,
+   "created_at": "2026-12-02T09:01:48Z",
+   "updated_at": "2026-12-02T09:03:29Z",
+   "duration_s": 101.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "gitprivclaude",
+   "head_branch": "oma/oeis-a401314.R1.H1",
+   "run_number": 162331
+  },
+  {
+   "run_id": 46835799341,
+   "created_at": "2026-12-02T07:49:12Z",
+   "updated_at": "2026-12-02T07:49:14Z",
+   "duration_s": 2.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "chenran818",
+   "head_branch": "oma/batch-20261202-072630-31b8",
+   "run_number": 162259
+  },
+  {
+   "run_id": 46829535869,
+   "created_at": "2026-12-02T07:03:27Z",
+   "updated_at": "2026-12-02T07:05:22Z",
+   "duration_s": 115.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "mushfique-dgist",
+   "head_branch": "oma-red2/256d31d1537eb865",
+   "run_number": 162175
+  },
+  {
+   "run_id": 46836097454,
+   "created_at": "2026-12-02T07:51:19Z",
+   "updated_at": "2026-12-02T07:51:28Z",
+   "duration_s": 9.0,
+   "conclusion": "skipped",
+   "event": "pull_request",
+   "actor": "hafidh561",
+   "head_branch": "oma/batch-20261202-074947-51c4",
+   "run_number": 162263
+  },
+  {
+   "run_id": 46828093708,
+   "created_at": "2026-12-02T06:52:43Z",
+   "updated_at": "2026-12-02T06:59:43Z",
+   "duration_s": 420.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "AlexZander-666",
+   "head_branch": "oma/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H2.R2.H3.R1.H1.R1.H2.R",
+   "run_number": 162077
+  },
+  {
+   "run_id": 46832783935,
+   "created_at": "2026-12-02T07:27:23Z",
+   "updated_at": "2026-12-02T07:30:08Z",
+   "duration_s": 165.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "oma/AlspachConjecture.alspach_conjecture.variants.even.R2.H3.R2.H3.R1.H2.R1.H4.R",
+   "run_number": 162224
+  },
+  {
+   "run_id": 46842435778,
+   "created_at": "2026-12-02T08:33:50Z",
+   "updated_at": "2026-12-02T08:35:51Z",
+   "duration_s": 121.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "xor2k",
+   "head_branch": "oma/mo-249252",
+   "run_number": 162304
+  },
+  {
+   "run_id": 46828599167,
+   "created_at": "2026-12-02T06:56:29Z",
+   "updated_at": "2026-12-02T06:58:24Z",
+   "duration_s": 115.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Vigants",
+   "head_branch": "oma/Erdos882.erdos_882",
+   "run_number": 162105
+  },
+  {
+   "run_id": 46825602946,
+   "created_at": "2026-12-02T06:33:41Z",
+   "updated_at": "2026-12-02T06:35:11Z",
+   "duration_s": 90.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "yhay81",
+   "head_branch": "oma/mo-375068-refiled",
+   "run_number": 161967
+  },
+  {
+   "run_id": 46827666496,
+   "created_at": "2026-12-02T06:49:31Z",
+   "updated_at": "2026-12-02T06:51:50Z",
+   "duration_s": 139.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "StartupBros",
+   "head_branch": "oma/mo-443818",
+   "run_number": 162056
+  },
+  {
+   "run_id": 46845487095,
+   "created_at": "2026-12-02T08:53:07Z",
+   "updated_at": "2026-12-02T08:55:05Z",
+   "duration_s": 118.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "cdev9",
+   "head_branch": "oma/oeis-a283814",
+   "run_number": 162320
+  },
+  {
+   "run_id": 46828425233,
+   "created_at": "2026-12-02T06:55:11Z",
+   "updated_at": "2026-12-02T06:57:01Z",
+   "duration_s": 110.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "Zejzz",
+   "head_branch": "proof/mo-168967-20261130",
+   "run_number": 162100
+  },
+  {
+   "run_id": 47168415529,
+   "created_at": "2026-12-03T17:58:09Z",
+   "updated_at": "2026-12-03T18:02:35Z",
+   "duration_s": 266.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "eilamc14",
+   "head_branch": "oma/oeis-prime-pair-4b585cfa",
+   "run_number": 162337
+  },
+  {
+   "run_id": 47173056738,
+   "created_at": "2026-12-03T18:22:30Z",
+   "updated_at": "2026-12-03T18:24:02Z",
+   "duration_s": 92.0,
+   "conclusion": "failure",
+   "event": "pull_request",
+   "actor": "eilamc14",
+   "head_branch": "oma/oeis-a292084.R2.H2.R1.H2.R1.H2.R1.H4.R1.H3",
+   "run_number": 162338
+  },
+  {
+   "run_id": 47179213764,
+   "created_at": "2026-12-03T18:55:15Z",
+   "updated_at": "2026-12-03T18:58:57Z",
+   "duration_s": 222.0,
+   "conclusion": "success",
+   "event": "pull_request",
+   "actor": "dzako",
+   "head_branch": "oma/mo-297952-proof",
+   "run_number": 162339
+  }
+ ],
+ "jobs_sample_n": 18,
+ "jobs": [
+  {
+   "run_id": 46836447911,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:53:52Z",
+   "completed_at": "2026-12-02T07:55:10Z",
+   "runner_name": "GitHub Actions 1000163307",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:53:53Z",
+     "completed_at": "2026-12-02T07:53:54Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:53:54Z",
+     "completed_at": "2026-12-02T07:53:58Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:53:58Z",
+     "completed_at": "2026-12-02T07:53:59Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:53:59Z",
+     "completed_at": "2026-12-02T07:54:01Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:54:01Z",
+     "completed_at": "2026-12-02T07:54:01Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:54:01Z",
+     "completed_at": "2026-12-02T07:54:02Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:54:02Z",
+     "completed_at": "2026-12-02T07:54:45Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:54:45Z",
+     "completed_at": "2026-12-02T07:54:45Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:54:45Z",
+     "completed_at": "2026-12-02T07:55:07Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:55:07Z",
+     "completed_at": "2026-12-02T07:55:07Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:55:07Z",
+     "completed_at": "2026-12-02T07:55:08Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:55:08Z",
+     "completed_at": "2026-12-02T07:55:08Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:55:08Z",
+     "completed_at": "2026-12-02T07:55:09Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:55:09Z",
+     "completed_at": "2026-12-02T07:55:09Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46827741176,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T06:50:08Z",
+   "completed_at": "2026-12-02T06:52:10Z",
+   "runner_name": "GitHub Actions 1000163088",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:09Z",
+     "completed_at": "2026-12-02T06:50:10Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:10Z",
+     "completed_at": "2026-12-02T06:50:15Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:15Z",
+     "completed_at": "2026-12-02T06:50:16Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:16Z",
+     "completed_at": "2026-12-02T06:50:17Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:17Z",
+     "completed_at": "2026-12-02T06:50:19Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:19Z",
+     "completed_at": "2026-12-02T06:50:20Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:50:20Z",
+     "completed_at": "2026-12-02T06:51:51Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:51Z",
+     "completed_at": "2026-12-02T06:51:51Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:51Z",
+     "completed_at": "2026-12-02T06:52:07Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:52:07Z",
+     "completed_at": "2026-12-02T06:52:07Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:52:07Z",
+     "completed_at": "2026-12-02T06:52:08Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:52:08Z",
+     "completed_at": "2026-12-02T06:52:08Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:52:08Z",
+     "completed_at": "2026-12-02T06:52:08Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:52:08Z",
+     "completed_at": "2026-12-02T06:52:08Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46829199872,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:01:01Z",
+   "completed_at": "2026-12-02T07:03:02Z",
+   "runner_name": "GitHub Actions 1000163161",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:02Z",
+     "completed_at": "2026-12-02T07:01:03Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:03Z",
+     "completed_at": "2026-12-02T07:01:08Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:08Z",
+     "completed_at": "2026-12-02T07:01:09Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:09Z",
+     "completed_at": "2026-12-02T07:01:10Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:10Z",
+     "completed_at": "2026-12-02T07:01:11Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:11Z",
+     "completed_at": "2026-12-02T07:01:11Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:11Z",
+     "completed_at": "2026-12-02T07:02:37Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:37Z",
+     "completed_at": "2026-12-02T07:02:37Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:37Z",
+     "completed_at": "2026-12-02T07:02:58Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:58Z",
+     "completed_at": "2026-12-02T07:02:58Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:58Z",
+     "completed_at": "2026-12-02T07:02:59Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:59Z",
+     "completed_at": "2026-12-02T07:02:59Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:59Z",
+     "completed_at": "2026-12-02T07:03:00Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:03:00Z",
+     "completed_at": "2026-12-02T07:03:00Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46827696170,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T06:49:48Z",
+   "completed_at": "2026-12-02T06:51:33Z",
+   "runner_name": "GitHub Actions 1000163082",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:48Z",
+     "completed_at": "2026-12-02T06:49:49Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:49Z",
+     "completed_at": "2026-12-02T06:49:54Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:54Z",
+     "completed_at": "2026-12-02T06:49:54Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:54Z",
+     "completed_at": "2026-12-02T06:49:56Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:56Z",
+     "completed_at": "2026-12-02T06:49:57Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:57Z",
+     "completed_at": "2026-12-02T06:49:58Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:58Z",
+     "completed_at": "2026-12-02T06:51:13Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:13Z",
+     "completed_at": "2026-12-02T06:51:13Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:13Z",
+     "completed_at": "2026-12-02T06:51:29Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:29Z",
+     "completed_at": "2026-12-02T06:51:29Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:29Z",
+     "completed_at": "2026-12-02T06:51:30Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:30Z",
+     "completed_at": "2026-12-02T06:51:30Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:30Z",
+     "completed_at": "2026-12-02T06:51:30Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:51:30Z",
+     "completed_at": "2026-12-02T06:51:30Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46827487721,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T06:48:09Z",
+   "completed_at": "2026-12-02T06:49:26Z",
+   "runner_name": "GitHub Actions 1000163069",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:10Z",
+     "completed_at": "2026-12-02T06:48:11Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:11Z",
+     "completed_at": "2026-12-02T06:48:16Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:16Z",
+     "completed_at": "2026-12-02T06:48:17Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:17Z",
+     "completed_at": "2026-12-02T06:48:17Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:17Z",
+     "completed_at": "2026-12-02T06:48:18Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:18Z",
+     "completed_at": "2026-12-02T06:48:19Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:19Z",
+     "completed_at": "2026-12-02T06:48:59Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:59Z",
+     "completed_at": "2026-12-02T06:48:59Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:48:59Z",
+     "completed_at": "2026-12-02T06:49:23Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:23Z",
+     "completed_at": "2026-12-02T06:49:23Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:23Z",
+     "completed_at": "2026-12-02T06:49:24Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:24Z",
+     "completed_at": "2026-12-02T06:49:24Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:24Z",
+     "completed_at": "2026-12-02T06:49:25Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:49:25Z",
+     "completed_at": "2026-12-02T06:49:25Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46829192803,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:00:58Z",
+   "completed_at": "2026-12-02T07:02:17Z",
+   "runner_name": "GitHub Actions 1000163159",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:59Z",
+     "completed_at": "2026-12-02T07:01:00Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:00Z",
+     "completed_at": "2026-12-02T07:01:04Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:04Z",
+     "completed_at": "2026-12-02T07:01:04Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:04Z",
+     "completed_at": "2026-12-02T07:01:05Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:05Z",
+     "completed_at": "2026-12-02T07:01:06Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:06Z",
+     "completed_at": "2026-12-02T07:01:06Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:06Z",
+     "completed_at": "2026-12-02T07:01:50Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:50Z",
+     "completed_at": "2026-12-02T07:01:50Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:01:50Z",
+     "completed_at": "2026-12-02T07:02:14Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:14Z",
+     "completed_at": "2026-12-02T07:02:14Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:14Z",
+     "completed_at": "2026-12-02T07:02:15Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:15Z",
+     "completed_at": "2026-12-02T07:02:15Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:15Z",
+     "completed_at": "2026-12-02T07:02:15Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:02:15Z",
+     "completed_at": "2026-12-02T07:02:16Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46825080252,
+   "conclusion_x": "skipped",
+   "job_name": "check",
+   "job_conclusion": "skipped",
+   "started_at": "2026-12-02T06:29:52Z",
+   "completed_at": "2026-12-02T06:29:52Z",
+   "runner_name": null,
+   "n_steps": 0,
+   "steps": []
+  },
+  {
+   "run_id": 46841049085,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T08:24:57Z",
+   "completed_at": "2026-12-02T08:26:21Z",
+   "runner_name": "GitHub Actions 1000163336",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:24:58Z",
+     "completed_at": "2026-12-02T08:24:59Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:24:59Z",
+     "completed_at": "2026-12-02T08:25:04Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:04Z",
+     "completed_at": "2026-12-02T08:25:05Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:05Z",
+     "completed_at": "2026-12-02T08:25:06Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:06Z",
+     "completed_at": "2026-12-02T08:25:08Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:08Z",
+     "completed_at": "2026-12-02T08:25:09Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:09Z",
+     "completed_at": "2026-12-02T08:25:52Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:52Z",
+     "completed_at": "2026-12-02T08:25:52Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:25:52Z",
+     "completed_at": "2026-12-02T08:26:17Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:26:17Z",
+     "completed_at": "2026-12-02T08:26:17Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:26:17Z",
+     "completed_at": "2026-12-02T08:26:18Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:26:18Z",
+     "completed_at": "2026-12-02T08:26:18Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:26:18Z",
+     "completed_at": "2026-12-02T08:26:19Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:26:19Z",
+     "completed_at": "2026-12-02T08:26:19Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46844379368,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T08:46:13Z",
+   "completed_at": "2026-12-02T08:48:37Z",
+   "runner_name": "GitHub Actions 1000163415",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:14Z",
+     "completed_at": "2026-12-02T08:46:15Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:15Z",
+     "completed_at": "2026-12-02T08:46:43Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:43Z",
+     "completed_at": "2026-12-02T08:46:45Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:45Z",
+     "completed_at": "2026-12-02T08:46:47Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:47Z",
+     "completed_at": "2026-12-02T08:46:51Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:51Z",
+     "completed_at": "2026-12-02T08:46:52Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:46:52Z",
+     "completed_at": "2026-12-02T08:48:14Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:14Z",
+     "completed_at": "2026-12-02T08:48:14Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:14Z",
+     "completed_at": "2026-12-02T08:48:33Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:33Z",
+     "completed_at": "2026-12-02T08:48:33Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:33Z",
+     "completed_at": "2026-12-02T08:48:34Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:34Z",
+     "completed_at": "2026-12-02T08:48:35Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:35Z",
+     "completed_at": "2026-12-02T08:48:35Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:48:35Z",
+     "completed_at": "2026-12-02T08:48:35Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46834606662,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:40:40Z",
+   "completed_at": "2026-12-02T07:42:27Z",
+   "runner_name": "GitHub Actions 1000163296",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:41Z",
+     "completed_at": "2026-12-02T07:40:42Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:42Z",
+     "completed_at": "2026-12-02T07:40:47Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:47Z",
+     "completed_at": "2026-12-02T07:40:48Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:48Z",
+     "completed_at": "2026-12-02T07:40:49Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:49Z",
+     "completed_at": "2026-12-02T07:40:50Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:50Z",
+     "completed_at": "2026-12-02T07:40:51Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:40:51Z",
+     "completed_at": "2026-12-02T07:42:15Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:15Z",
+     "completed_at": "2026-12-02T07:42:15Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:15Z",
+     "completed_at": "2026-12-02T07:42:23Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:23Z",
+     "completed_at": "2026-12-02T07:42:23Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:23Z",
+     "completed_at": "2026-12-02T07:42:24Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:24Z",
+     "completed_at": "2026-12-02T07:42:25Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:25Z",
+     "completed_at": "2026-12-02T07:42:25Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:42:25Z",
+     "completed_at": "2026-12-02T07:42:25Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46826563083,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T06:41:06Z",
+   "completed_at": "2026-12-02T06:43:24Z",
+   "runner_name": "GitHub Actions 1000163038",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:06Z",
+     "completed_at": "2026-12-02T06:41:07Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:07Z",
+     "completed_at": "2026-12-02T06:41:11Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:11Z",
+     "completed_at": "2026-12-02T06:41:11Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:11Z",
+     "completed_at": "2026-12-02T06:41:12Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:12Z",
+     "completed_at": "2026-12-02T06:41:15Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:15Z",
+     "completed_at": "2026-12-02T06:41:15Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:41:15Z",
+     "completed_at": "2026-12-02T06:42:35Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:42:35Z",
+     "completed_at": "2026-12-02T06:42:35Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:42:35Z",
+     "completed_at": "2026-12-02T06:43:22Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:43:22Z",
+     "completed_at": "2026-12-02T06:43:22Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:43:22Z",
+     "completed_at": "2026-12-02T06:43:22Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:43:22Z",
+     "completed_at": "2026-12-02T06:43:22Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:43:22Z",
+     "completed_at": "2026-12-02T06:43:23Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:43:23Z",
+     "completed_at": "2026-12-02T06:43:23Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46835823196,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:49:26Z",
+   "completed_at": "2026-12-02T07:51:37Z",
+   "runner_name": "GitHub Actions 1000163303",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:27Z",
+     "completed_at": "2026-12-02T07:49:28Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:28Z",
+     "completed_at": "2026-12-02T07:49:34Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:34Z",
+     "completed_at": "2026-12-02T07:49:34Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:34Z",
+     "completed_at": "2026-12-02T07:49:36Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:36Z",
+     "completed_at": "2026-12-02T07:49:37Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:37Z",
+     "completed_at": "2026-12-02T07:49:38Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:49:38Z",
+     "completed_at": "2026-12-02T07:51:07Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:07Z",
+     "completed_at": "2026-12-02T07:51:07Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:07Z",
+     "completed_at": "2026-12-02T07:51:33Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:33Z",
+     "completed_at": "2026-12-02T07:51:33Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:33Z",
+     "completed_at": "2026-12-02T07:51:34Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:34Z",
+     "completed_at": "2026-12-02T07:51:34Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:34Z",
+     "completed_at": "2026-12-02T07:51:35Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:51:35Z",
+     "completed_at": "2026-12-02T07:51:35Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46825736488,
+   "conclusion_x": "skipped",
+   "job_name": "check",
+   "job_conclusion": "skipped",
+   "started_at": "2026-12-02T06:34:52Z",
+   "completed_at": "2026-12-02T06:34:42Z",
+   "runner_name": null,
+   "n_steps": 0,
+   "steps": []
+  },
+  {
+   "run_id": 46828972866,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T06:59:27Z",
+   "completed_at": "2026-12-02T07:00:36Z",
+   "runner_name": "GitHub Actions 1000163135",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:27Z",
+     "completed_at": "2026-12-02T06:59:28Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:28Z",
+     "completed_at": "2026-12-02T06:59:31Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:31Z",
+     "completed_at": "2026-12-02T06:59:31Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:31Z",
+     "completed_at": "2026-12-02T06:59:32Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:32Z",
+     "completed_at": "2026-12-02T06:59:34Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:34Z",
+     "completed_at": "2026-12-02T06:59:34Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T06:59:34Z",
+     "completed_at": "2026-12-02T07:00:14Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:14Z",
+     "completed_at": "2026-12-02T07:00:14Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:14Z",
+     "completed_at": "2026-12-02T07:00:33Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:33Z",
+     "completed_at": "2026-12-02T07:00:33Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:33Z",
+     "completed_at": "2026-12-02T07:00:34Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:34Z",
+     "completed_at": "2026-12-02T07:00:34Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:34Z",
+     "completed_at": "2026-12-02T07:00:35Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:00:35Z",
+     "completed_at": "2026-12-02T07:00:35Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46828040702,
+   "conclusion_x": "skipped",
+   "job_name": "check",
+   "job_conclusion": "skipped",
+   "started_at": "2026-12-02T06:52:20Z",
+   "completed_at": "2026-12-02T06:52:19Z",
+   "runner_name": null,
+   "n_steps": 0,
+   "steps": []
+  },
+  {
+   "run_id": 46846897674,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T09:01:51Z",
+   "completed_at": "2026-12-02T09:03:28Z",
+   "runner_name": "GitHub Actions 1000163427",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:01:52Z",
+     "completed_at": "2026-12-02T09:01:53Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:01:53Z",
+     "completed_at": "2026-12-02T09:01:58Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:01:58Z",
+     "completed_at": "2026-12-02T09:01:58Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:01:58Z",
+     "completed_at": "2026-12-02T09:02:00Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:02:00Z",
+     "completed_at": "2026-12-02T09:02:03Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:02:03Z",
+     "completed_at": "2026-12-02T09:02:04Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:02:04Z",
+     "completed_at": "2026-12-02T09:02:58Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:02:58Z",
+     "completed_at": "2026-12-02T09:02:58Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:02:58Z",
+     "completed_at": "2026-12-02T09:03:23Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:03:23Z",
+     "completed_at": "2026-12-02T09:03:23Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:03:23Z",
+     "completed_at": "2026-12-02T09:03:25Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:03:25Z",
+     "completed_at": "2026-12-02T09:03:25Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:03:25Z",
+     "completed_at": "2026-12-02T09:03:25Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T09:03:25Z",
+     "completed_at": "2026-12-02T09:03:25Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46832783935,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T07:27:27Z",
+   "completed_at": "2026-12-02T07:30:08Z",
+   "runner_name": "GitHub Actions 1000163278",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:27Z",
+     "completed_at": "2026-12-02T07:27:28Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:28Z",
+     "completed_at": "2026-12-02T07:27:34Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:34Z",
+     "completed_at": "2026-12-02T07:27:35Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:35Z",
+     "completed_at": "2026-12-02T07:27:36Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:36Z",
+     "completed_at": "2026-12-02T07:27:41Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:41Z",
+     "completed_at": "2026-12-02T07:27:41Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:27:41Z",
+     "completed_at": "2026-12-02T07:28:58Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:28:58Z",
+     "completed_at": "2026-12-02T07:28:58Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:28:58Z",
+     "completed_at": "2026-12-02T07:30:04Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:30:04Z",
+     "completed_at": "2026-12-02T07:30:04Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:30:04Z",
+     "completed_at": "2026-12-02T07:30:05Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:30:05Z",
+     "completed_at": "2026-12-02T07:30:05Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:30:05Z",
+     "completed_at": "2026-12-02T07:30:06Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T07:30:06Z",
+     "completed_at": "2026-12-02T07:30:06Z"
+    }
+   ]
+  },
+  {
+   "run_id": 46845487095,
+   "conclusion_x": "success",
+   "job_name": "check",
+   "job_conclusion": "success",
+   "started_at": "2026-12-02T08:53:11Z",
+   "completed_at": "2026-12-02T08:55:04Z",
+   "runner_name": "GitHub Actions 1000163420",
+   "n_steps": 14,
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:12Z",
+     "completed_at": "2026-12-02T08:53:13Z"
+    },
+    {
+     "name": "Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:13Z",
+     "completed_at": "2026-12-02T08:53:17Z"
+    },
+    {
+     "name": "Exactly one new file under proofs/, reductions/ or statements/",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:17Z",
+     "completed_at": "2026-12-02T08:53:18Z"
+    },
+    {
+     "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:18Z",
+     "completed_at": "2026-12-02T08:53:20Z"
+    },
+    {
+     "name": "Lint (before anything compiles)",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:20Z",
+     "completed_at": "2026-12-02T08:53:20Z"
+    },
+    {
+     "name": "Pinned formal-conjectures",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:20Z",
+     "completed_at": "2026-12-02T08:53:21Z"
+    },
+    {
+     "name": "Run actions/cache/restore@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:53:21Z",
+     "completed_at": "2026-12-02T08:54:43Z"
+    },
+    {
+     "name": "Lean toolchain and Mathlib cache",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:54:43Z",
+     "completed_at": "2026-12-02T08:54:43Z"
+    },
+    {
+     "name": "Compile and audit axioms",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:54:43Z",
+     "completed_at": "2026-12-02T08:55:00Z"
+    },
+    {
+     "name": "Record PR number",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:55:00Z",
+     "completed_at": "2026-12-02T08:55:00Z"
+    },
+    {
+     "name": "Run actions/upload-artifact@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:55:00Z",
+     "completed_at": "2026-12-02T08:55:01Z"
+    },
+    {
+     "name": "Fail unless accepted",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:55:01Z",
+     "completed_at": "2026-12-02T08:55:01Z"
+    },
+    {
+     "name": "Post Run actions/checkout@v4",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:55:01Z",
+     "completed_at": "2026-12-02T08:55:02Z"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success",
+     "started_at": "2026-12-02T08:55:02Z",
+     "completed_at": "2026-12-02T08:55:02Z"
+    }
+   ]
+  }
+ ],
+ "metrics": {
+  "n_durations": 100,
+  "median_s": 111.0,
+  "p10_s": 1.0,
+  "p90_s": 173.0,
+  "max_s": 536.0,
+  "min_s": 0.0,
+  "mean_s": 111.0,
+  "conclusions": {
+   "success": 74,
+   "skipped": 21,
+   "startup_failure": 3,
+   "failure": 2
+  },
+  "has_compile_step": null,
+  "jobs_with_compile_step": 15,
+  "jobs_total": 18,
+  "compile_step_durations_s": [
+   22.0,
+   16.0,
+   21.0,
+   16.0,
+   24.0,
+   24.0,
+   25.0,
+   19.0,
+   8.0,
+   47.0,
+   26.0,
+   19.0,
+   25.0,
+   66.0,
+   17.0
+  ]
+ },
+ "throughput": {
+  "window_days": 2,
+  "runs_per_day_from_pool": 200.0,
+  "outcomes_total": 32519,
+  "outcomes_per_day": 5420.0,
+  "ratio_outcomes_to_runs": 13.01
+ },
+ "requests": [
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=1&created=2026-11-26..202",
+   "status": 200,
+   "elapsed": 0.56,
+   "bytes": 12812,
+   "remaining": "59",
+   "date": "Fri, 04 Dec 2026 06:50:34 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/batch-check.yml/runs?per_page=1&created=2026-11-26..202",
+   "status": 200,
+   "elapsed": 0.59,
+   "bytes": 15225,
+   "remaining": "58",
+   "date": "Fri, 04 Dec 2026 06:50:34 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status=completed&crea",
+   "status": 200,
+   "elapsed": 2.64,
+   "bytes": 1310410,
+   "remaining": "57",
+   "date": "Fri, 04 Dec 2026 06:50:36 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status=completed&crea",
+   "status": 200,
+   "elapsed": 2.61,
+   "bytes": 1310123,
+   "remaining": "56",
+   "date": "Fri, 04 Dec 2026 06:50:39 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status=completed&crea",
+   "status": 200,
+   "elapsed": 2.68,
+   "bytes": 1316579,
+   "remaining": "55",
+   "date": "Fri, 04 Dec 2026 06:50:42 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/workflows/check-proof.yml/runs?per_page=100&status=completed&crea",
+   "status": 200,
+   "elapsed": 9.49,
+   "bytes": 1316335,
+   "remaining": "54",
+   "date": "Fri, 04 Dec 2026 06:50:51 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46836447911/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.64,
+   "bytes": 3361,
+   "remaining": "53",
+   "date": "Fri, 04 Dec 2026 06:50:52 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46827741176/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.78,
+   "bytes": 3362,
+   "remaining": "52",
+   "date": "Fri, 04 Dec 2026 06:50:53 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46838441732/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.48,
+   "bytes": 27,
+   "remaining": "51",
+   "date": "Fri, 04 Dec 2026 06:50:54 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46829199872/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.74,
+   "bytes": 3371,
+   "remaining": "50",
+   "date": "Fri, 04 Dec 2026 06:50:54 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46827696170/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.66,
+   "bytes": 3361,
+   "remaining": "49",
+   "date": "Fri, 04 Dec 2026 06:50:55 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46827487721/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.71,
+   "bytes": 3374,
+   "remaining": "48",
+   "date": "Fri, 04 Dec 2026 06:50:56 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46829192803/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 1.0,
+   "bytes": 3432,
+   "remaining": "47",
+   "date": "Fri, 04 Dec 2026 06:50:57 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46825080252/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.48,
+   "bytes": 945,
+   "remaining": "46",
+   "date": "Fri, 04 Dec 2026 06:50:57 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46841049085/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.87,
+   "bytes": 3362,
+   "remaining": "45",
+   "date": "Fri, 04 Dec 2026 06:50:58 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46844379368/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.69,
+   "bytes": 3362,
+   "remaining": "44",
+   "date": "Fri, 04 Dec 2026 06:50:59 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46834606662/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.71,
+   "bytes": 3366,
+   "remaining": "43",
+   "date": "Fri, 04 Dec 2026 06:51:00 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46826563083/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.64,
+   "bytes": 3399,
+   "remaining": "42",
+   "date": "Fri, 04 Dec 2026 06:51:00 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46835823196/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.7,
+   "bytes": 3368,
+   "remaining": "41",
+   "date": "Fri, 04 Dec 2026 06:51:01 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46825736488/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.48,
+   "bytes": 934,
+   "remaining": "40",
+   "date": "Fri, 04 Dec 2026 06:51:01 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46843851366/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.64,
+   "bytes": 27,
+   "remaining": "39",
+   "date": "Fri, 04 Dec 2026 06:51:02 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46828972866/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.59,
+   "bytes": 3364,
+   "remaining": "38",
+   "date": "Fri, 04 Dec 2026 06:51:03 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46828040702/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.48,
+   "bytes": 934,
+   "remaining": "37",
+   "date": "Fri, 04 Dec 2026 06:51:03 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46846897674/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.8,
+   "bytes": 3367,
+   "remaining": "36",
+   "date": "Fri, 04 Dec 2026 06:51:04 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46832783935/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.69,
+   "bytes": 3435,
+   "remaining": "35",
+   "date": "Fri, 04 Dec 2026 06:51:05 GMT"
+  },
+  {
+   "path": "/repos/lefttosolve2/open-math-agents/actions/runs/46845487095/jobs?per_page=100",
+   "status": 200,
+   "elapsed": 0.72,
+   "bytes": 3361,
+   "remaining": "34",
+   "date": "Fri, 04 Dec 2026 06:51:05 GMT"
+  }
+ ],
+ "n_requests": 26,
+ "bytes_total": 5334996,
+ "stop": null
+}

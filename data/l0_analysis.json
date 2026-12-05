@@ -1,0 +1,278 @@
+{
+  "phase": "L0",
+  "fetched": {
+    "api_solved": {
+      "url": "https://lefttosolve.com/api/solved",
+      "tag": "api_solved",
+      "status": 200,
+      "bytes": 13600346,
+      "sha256": "5ebdadb913dbbd13fc6677038b6ec70dac72611b6594f05df479b69e1209b67e",
+      "Date": "Wed, 02 Dec 2026 16:28:32 GMT",
+      "ETag": null,
+      "Content-Type": "application/json; charset=utf-8",
+      "Last-Modified": null,
+      "fetched_at": "2026-12-02T20:28:32",
+      "elapsed_s": 5.351
+    },
+    "api_stats": {
+      "url": "https://lefttosolve.com/api/stats",
+      "tag": "api_stats",
+      "status": 200,
+      "bytes": 2160757,
+      "sha256": "8ed3e9218d837c52b70edec3463c70e029b8d3cbdb25d6889ddcc281ee9cc2a0",
+      "Date": "Wed, 02 Dec 2026 16:28:19 GMT",
+      "ETag": null,
+      "Content-Type": "application/json; charset=utf-8",
+      "Last-Modified": null,
+      "fetched_at": "2026-12-02T20:28:24",
+      "elapsed_s": 9.606
+    }
+  },
+  "parse": {
+    "total": 32519,
+    "parsed": 32519,
+    "unparsed": 0,
+    "unparsed_frac": 0.0,
+    "unparsed_samples": []
+  },
+  "census": {
+    "kind_x_family": {
+      "pending": {
+        "mo": 2635,
+        "oeis": 3985,
+        "other": 292,
+        "erdos": 4,
+        "formal-conjectures": 10,
+        "ms": 14
+      },
+      "reduction": {
+        "formal-conjectures": 12209,
+        "oeis": 952,
+        "mo": 109,
+        "other": 231,
+        "ms": 56
+      },
+      "known": {
+        "formal-conjectures": 1835,
+        "oeis": 4114,
+        "mo": 926,
+        "other": 531,
+        "ms": 78,
+        "erdos": 36
+      },
+      "misstated": {
+        "oeis": 909,
+        "mo": 632,
+        "other": 182,
+        "ms": 49,
+        "erdos": 8,
+        "formal-conjectures": 24
+      },
+      "open": {
+        "oeis": 2348,
+        "formal-conjectures": 28,
+        "mo": 192,
+        "other": 30,
+        "ms": 18
+      },
+      "warmup": {
+        "formal-conjectures": 79,
+        "other": 3
+      }
+    },
+    "kind_totals": {
+      "pending": 6940,
+      "reduction": 13557,
+      "known": 7520,
+      "misstated": 1804,
+      "open": 2616,
+      "warmup": 82
+    },
+    "family_totals": {
+      "mo": 4494,
+      "oeis": 12308,
+      "other": 1269,
+      "erdos": 48,
+      "formal-conjectures": 14185,
+      "ms": 215
+    },
+    "timestamp_date": "Wed, 02 Dec 2026 16:28:32 GMT"
+  },
+  "denominators": {
+    "D_fc_known_open": 1863,
+    "D_fc_known": 1835,
+    "D_fc_open": 28,
+    "D_known_all": 7520,
+    "D_open_all": 2616,
+    "D_total": 32519
+  },
+  "coverage": {
+    "D": 1863,
+    "exact": 0,
+    "prefix_only": 0,
+    "module": 20,
+    "any": 0,
+    "M1_exact": 0.0,
+    "M1_prefix_only": 0.0,
+    "M1_any": 0.0,
+    "M2_module": 0.01074,
+    "M1_known_exact": 0.0,
+    "M1_known_any": 0.0,
+    "samples_hit": []
+  },
+  "calibration_seed42": {
+    "n": 20,
+    "hits": 0,
+    "module_hits": 0,
+    "records": [
+      {
+        "problem_id": "Erdos1085.erdos_1085.variants.upper_lower_d5_odd",
+        "decl": "Erdos1085.erdos_1085",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos559.erdos_559.variants.tikhomirov",
+        "decl": "Erdos559.erdos_559",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos321.erdos_321.variants.upper",
+        "decl": "Erdos321.erdos_321",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos1062.erdos_1062.variants.lebensold_bounds",
+        "decl": "Erdos1062.erdos_1062",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos926.erdos_926.variants.aks",
+        "decl": "Erdos926.erdos_926",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos878.erdos_878.parts.iv",
+        "decl": "Erdos878.erdos_878",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos743.erdos_743.variants.stars_or_paths",
+        "decl": "Erdos743.erdos_743",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos652.erdos_652.variants.first",
+        "decl": "Erdos652.erdos_652",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Green24.variants.lower_HL",
+        "decl": "Green24.variants",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos357.erdos_357.variants.hegyvari",
+        "decl": "Erdos357.erdos_357",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos436.erdos_436.variants.five_two",
+        "decl": "Erdos436.erdos_436",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Constant14.c14_ge_4",
+        "decl": "Constant14.c14_ge_4",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "EuclideanRamseyCircle.at_most_five_circle_points_ramsey",
+        "decl": "EuclideanRamseyCircle.at_most_five_circle_points_ramsey",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos241.erdos_241.variants.lower_bound",
+        "decl": "Erdos241.erdos_241",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos772.erdos_772.variants.alon_erdos",
+        "decl": "Erdos772.erdos_772",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos507.erdos_507.lower",
+        "decl": "Erdos507.erdos_507",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos1186.erdos_1186.variants.prs_bounds",
+        "decl": "Erdos1186.erdos_1186",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos619.erdos_619.variants.h_three_lower",
+        "decl": "Erdos619.erdos_619",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos975.erdos_975.variants.upper_bound",
+        "decl": "Erdos975.erdos_975",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      },
+      {
+        "problem_id": "Erdos629.erdos_629.variants.property_b",
+        "decl": "Erdos629.erdos_629",
+        "exact": false,
+        "prefix": false,
+        "module": false
+      }
+    ]
+  },
+  "stoplines": {
+    "download_le_200mb": true,
+    "requests_le_400": true,
+    "unparsed_le_30pct": true,
+    "coverage_known_ge_10pct": false
+  },
+  "runtime_s": 2.63,
+  "decl_names_size": 680729
+}

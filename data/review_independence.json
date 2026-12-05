@@ -1,0 +1,28 @@
+{
+ "phase": "L4-close",
+ "block": 2,
+ "generated_at": "2026-12-04T10:57:58",
+ "n_verdicts_unique": 9183,
+ "n_verdicts_in_solved": 8791,
+ "record_fields_histogram": {
+  "date | evidence | pr | reason": 3315,
+  "date | evidence | note | pr | routine": 2591,
+  "date | evidence | reason": 1863,
+  "date | reason": 1334,
+  "date | evidence | note | pr": 79,
+  "date | evidence | note | pr | reason | routine": 1
+ },
+ "author_fields_in_records": [],
+ "author_in_records_present": false,
+ "file_commits_sampled": 100,
+ "file_commit_authors": {
+  "claude": 89,
+  "Guillaume B": 9,
+  "Guillaume BAUD": 2
+ },
+ "file_commit_author_share_claude": 0.89,
+ "org_public_members": [],
+ "handles_in_api_solved": 1098,
+ "verdict_authorship_determinable": false,
+ "conclusion": "Независимость оси open_review НЕ подтверждена. Записи вердиктов не содержат поля автора (только date/pr/evidence/reason|note), поэтому атрибуция вердикта конкретному лицу внутри файла невозможна в принципе. История коммитов самого файла: 89 из 100 (89.0%) — аккаунт 'claude'; организация lefttosolve2 не публикует участников. Следовательно ось human-ревью является внутренним слоем платформы, а не внешним независимым аудитом."
+}

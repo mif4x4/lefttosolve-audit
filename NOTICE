@@ -1,0 +1,14 @@
+NOTICE
+
+mif4x4 - lefttosolve-audit
+Copyright 2026 mif4x4
+
+This audit examines the lefttosolve / open-math-agents platform
+(https://lefttosolve.com, https://github.com/lefttosolve2/open-math-agents).
+The platform's source corpus is not redistributed here; data/ contains aggregated
+audit output only.
+
+The audit is conducted under the Codity framework, base specification v1.0.0,
+DOI 10.5281/zenodo.23681953.
+
+For the full license text, see the LICENSE file included with this distribution.

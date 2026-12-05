@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite it as below."
+type: dataset
+title: "Formal Verification Meets Synthetic Attribution: Multi-Layer Audit of the lefttosolve / open-math-agents Platform"
+abstract: >-
+  Pre-registered multi-layer audit of 32,519 outcomes on lefttosolve.com under the Codity
+  framework. The platform's Lean verification is real: CI compiles every submitted proof against
+  a pinned formal-conjectures checkout with cached Mathlib and rejects proofs depending on
+  sorryAx. Its attribution is synthetic: recorded model names do not correspond to public
+  models, and 89 of 100 commits to the human-review file belong to a single automated account,
+  with no author field per verdict. CI coverage of outcomes is measured at approximately 6,788
+  verified files against 32,519 outcomes (79.1 percent without a dedicated check), explained by
+  the outcome taxonomy rather than presented as evidence of fabrication. Kernel execution of Lean
+  definitions succeeded on 3 of 3 correct executable anchors. Every reported number ships with
+  the per-record data needed to recompute it.
+authors:
+  - name: "Dyachkov, Mikhail"
+    given-names: "Mikhail"
+    family-names: "Dyachkov"
+    alias: "mif4x4"
+version: "1.0.0"
+date-released: "2026-12-04"
+year: 2026
+url: "https://github.com/mif4x4/lefttosolve-audit"
+repository-code: "https://github.com/mif4x4/lefttosolve-audit"
+keywords:
+  - Lean 4
+  - formal verification
+  - provenance
+  - research integrity
+  - synthetic data attribution
+  - reproducibility
+  - audit
+  - dataset
+references:
+  - type: software
+    title: "Codity v1.0.0 - base specification"
+    doi: "10.5281/zenodo.23681953"
+  - type: software
+    title: "Measuring the Gap: Formal vs Semantic Validity in AI-Generated Mathematics"
+    doi: "10.5281/zenodo.24555576"
+license: Apache-2.0

@@ -1,0 +1,70 @@
+{
+ "repo": "lefttosolve2/open-math-agents",
+ "workflow": "check-proof.yml",
+ "purpose": "Decide whether the window count of 2,500 check-proof runs is a real total (confirmed by per-day created= filters) or an API pagination cap.",
+ "queried_at": "2026-12-04T13:23:18",
+ "by_day": {
+  "2026-11-26": {
+   "status": 200,
+   "total_count": 864,
+   "remaining": "4977",
+   "elapsed_s": 1.13
+  },
+  "2026-11-27": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4976",
+   "elapsed_s": 0.71
+  },
+  "2026-11-28": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4975",
+   "elapsed_s": 0.97
+  },
+  "2026-11-29": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4974",
+   "elapsed_s": 0.82
+  },
+  "2026-11-30": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4973",
+   "elapsed_s": 0.77
+  },
+  "2026-12-01": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4972",
+   "elapsed_s": 0.73
+  },
+  "2026-12-02": {
+   "status": 200,
+   "total_count": 2500,
+   "remaining": "4971",
+   "elapsed_s": 0.68
+  },
+  "2026-12-03": {
+   "status": 200,
+   "total_count": 3,
+   "remaining": "4970",
+   "elapsed_s": 0.79
+  }
+ },
+ "window_query": {
+  "status": 200,
+  "total_count": 2500,
+  "remaining": "4969",
+  "elapsed_s": 0.65
+ },
+ "sum_by_day": 15867,
+ "conclusion": "MISMATCH: window 2500 vs sum-by-day 15867 — one of the two is truncated; the 79.1% figure must be withdrawn.",
+ "batch_window": {
+  "status": 200,
+  "total_count": 67,
+  "remaining": "4968",
+  "elapsed_s": 0.71
+ }
+}

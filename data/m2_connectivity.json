@@ -1,0 +1,15 @@
+{
+ "phase": "L4-close",
+ "block": 3,
+ "metric": "M2_connectivity_module_dedup",
+ "source": "[internal corpus]",
+ "n_declarations": 680821,
+ "n_unique_modules": 4922,
+ "mean_imports_per_module": 3.833,
+ "median_imports_per_module": 3,
+ "p90_imports_per_module": 6,
+ "max_imports_per_module": 17,
+ "lts_side_mean_imports_per_lean_file": 0.01,
+ "unit_note": "Сравнение 0.010 (lts: импорты на .lean-файл, n=2223) против mathlib пересчитано на ЕДИНИЦУ «уникальный модуль» — в Lean 4 модуль = файл, поэтому это максимально близкое выравнивание без скачивания исходников. Остаточная несопоставимость: lts-файлы почти автономны (медиана 0), mathlib-модули имеют развитую сеть импортов.",
+ "elapsed_s": 16.6
+}
