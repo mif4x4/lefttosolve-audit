@@ -397,7 +397,7 @@ LF line endings (`.gitattributes` sets `* -text`), so hashes survive a clone on 
 ## Citation
 
 **DOI: [10.5281/zenodo.24860713](https://doi.org/10.5281/zenodo.24860713)** (concept DOI, always resolves to the latest version).
-Version v1.0.0 is archived as [10.5281/zenodo.24860714](https://doi.org/10.5281/zenodo.24860714).
+Versions v1.0.0-v1.0.2 are archived; the latest (v1.0.2) is [10.5281/zenodo.24866266](https://doi.org/10.5281/zenodo.24866266).
 
 ## Related Audits & Citation
 

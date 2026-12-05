@@ -20,7 +20,7 @@ authors:
   - given-names: "Mikhail"
     family-names: "Dyachkov"
     alias: "mif4x4"
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-12-05"
 url: "https://github.com/mif4x4/lefttosolve-audit"
 repository-code: "https://github.com/mif4x4/lefttosolve-audit"
@@ -32,6 +32,12 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24860714"
     description: "Version DOI - v1.0.0 as archived"
+  - type: doi
+    value: "10.5281/zenodo.24863625"
+    description: "Version DOI - v1.0.1 as archived"
+  - type: doi
+    value: "10.5281/zenodo.24866266"
+    description: "Version DOI - v1.0.2 as archived"
 keywords:
   - lean4
   - formal verification
